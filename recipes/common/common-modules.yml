@@ -144,9 +144,9 @@ modules:
 
         # theme and GUI
         - gnome-icon-theme
-        - paper-icon-theme
         - breeze-icon-theme
-        - papirus-icon-theme
+        - oxygen-icon-theme
+        - oxygen-cursor-themes
 
         # software developing
         - nodejs24
