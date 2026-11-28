@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/module-stage-list-v1.json
 
 modules:
+  - type: os-release
+    properties:
+      NAME: Lazy OS
+      PRETTY_NAME: Lazy Os based on Bluebuild
   - type: dnf
     repos:
       copr:
@@ -22,6 +26,7 @@ modules:
     repos:
       copr:
         - dejan/lazygit
+        - lihaohong/yazi
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
     remove:
@@ -90,6 +95,7 @@ modules:
         - playerctl
         - qt5-qtwayland
         - qt6-qtwayland
+        - qt6ct
         - vulkan-validation-layers
         - vulkan-tools
         - google-noto-emoji-fonts
@@ -124,6 +130,7 @@ modules:
         - plasma-systemsettings
         - ark
         - android-tools
+        - yazi
 
         # screenshot
         - slurp
@@ -148,6 +155,7 @@ modules:
 
         # utilities
         - alacritty
+        - foot
         - just
         - powerstat
         - btop
@@ -158,6 +166,7 @@ modules:
         - rclone
         - fuse
         - fuse-libs
+        - bat
 
   - type: systemd
     system:
@@ -168,6 +177,7 @@ modules:
     fonts:
       nerd-fonts:
         - GeistMono
+        - FiraCode
 
   - type: files
     files:

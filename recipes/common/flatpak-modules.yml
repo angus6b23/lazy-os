@@ -2,6 +2,7 @@ modules:
   - type: default-flatpaks
     configurations:
       - scope: user
+        notify: false
         repo:
           # you can override the title to make inclusion of both system and user repos clearer
           title: Flathub (user)
@@ -23,3 +24,15 @@ modules:
           - org.localsend.localsend_app
           - io.github.celluloid_player.Celluloid
           - org.jeffvli.feishin
+      - notify: false
+        scope: system
+        repo:
+          title: Flatpark (system)
+          url: https://dl.flatpark.org/flatpark.flatpakrepo
+        install:
+          - net.imput.helium
+      - notify: false
+        scope: user
+        repo:
+          title: Flatpark (user)
+          url: https://dl.flatpark.org/flatpark.flatpakrepo
