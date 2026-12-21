@@ -24,12 +24,22 @@ modules:
 
   - type: dnf
     repos:
+      files:
+        - https://raw.githubusercontent.com/terrapkg/packages/f44/anda/terra/release/terra.repo
+    install:
+      no-gpgchecks: true
+      packages:
+        # terra
+        - terra-release
+        - terra-gpg-keys
+
+  - type: dnf
+    repos:
       copr:
         - dejan/lazygit
         - lihaohong/yazi
       files:
         - https://pkgs.tailscale.com/stable/fedora/tailscale.repo
-        - https://raw.githubusercontent.com/terrapkg/packages/f44/anda/terra/release/terra.repo
     remove:
       packages:
         # remove ibus
@@ -67,10 +77,6 @@ modules:
         - fcitx5-mozc
         - fcitx5-autostart
         - fcitx5-configtool
-
-        # terra
-        - terra-release
-        - terra-gpg-keys
 
         # codecs and ffmpeg
         - mpv
