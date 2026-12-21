@@ -3,6 +3,7 @@ modules:
     install:
       packages:
         - niri
+        - luciole
         - noctalia
         - xdg-desktop-portal-gnome
         - xdg-desktop-portal-gtk

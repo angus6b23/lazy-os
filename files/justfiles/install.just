@@ -2,7 +2,6 @@ alias lazyvim := install-lazyvim
 alias flatpak := install-flatpaks
 alias brew := install-brew
 alias waydroid := install-waydroid
-alias omz := install-omz
 alias corepack := install-corepack
 
 # install lazyvim
