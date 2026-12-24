@@ -165,7 +165,6 @@ modules:
         - golang
 
         # utilities
-        - alacritty
         - foot
         - just
         - powerstat
