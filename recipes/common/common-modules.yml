@@ -84,6 +84,9 @@ modules:
         - ffmpeg-free
         - ffmpegthumbnailer
         - ffmpegthumbs
+        - openh264
+        - x265
+        - x265-libs
         - pipewire-libs-extra
 
         # environment
